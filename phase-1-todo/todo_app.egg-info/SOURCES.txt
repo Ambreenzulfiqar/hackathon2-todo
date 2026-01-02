@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+app/__init__.py
+app/main.py
+app/cli/__init__.py
+app/cli/cli_interface.py
+app/models/__init__.py
+app/models/todo.py
+app/services/__init__.py
+app/services/todo_service.py
+todo_app.egg-info/PKG-INFO
+todo_app.egg-info/SOURCES.txt
+todo_app.egg-info/dependency_links.txt
+todo_app.egg-info/entry_points.txt
+todo_app.egg-info/top_level.txt
